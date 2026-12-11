@@ -1,0 +1,35 @@
+name: flutter_taxi_fare_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  cupertino_icons: ^1.0.8
+  google_fonts: ^9.0.0 #สามารถใช้ฟอนต์จาก fonts.google.com ในแอปฯเราได้
+  font_awesome_flutter: ^11.0.0 #สามารถใช้ไอคอนจาก fontawesome.com ในแอปฯเราได้
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4 # ช่วยในการสร้าง icon ของแอปฯ
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+    
