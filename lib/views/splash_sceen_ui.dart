@@ -16,7 +16,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
   void initState() {
     super.initState();
     // แสดง Splash 3 วินาที แล้วไปหน้าคำนวณค่าโดยสาร
-    _timer = Timer(const Duration(seconds: 30), () {
+    _timer = Timer(const Duration(seconds: 3), () {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
