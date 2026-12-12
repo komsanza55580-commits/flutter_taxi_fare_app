@@ -10,7 +10,7 @@ Features
 🚕 หน้า คำนวณค่าโดยสารแท็กซี่ พร้อมแจ้งเตือนเมื่อกรอกข้อมูลไม่ครบ
 Screenshots
 
-<img width="214" height="477" alt="1Capture" src="https://github.com/user-attachments/assets/fb10bcda-849c-4658-9658-8864a8732bef" />
+<img width="1442" height="3202" alt="1Capture" src="https://github.com/user-attachments/assets/fb10bcda-849c-4658-9658-8864a8732bef" />
 
 
 <img width="1442" height="3202" alt="2" src="https://github.com/user-attachments/assets/a9869919-aedb-44c3-adf4-86fb068c0b8a" />
